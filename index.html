@@ -5,212 +5,408 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta
       name="description"
-      content="Aditi Shastri is a final-year B.Tech AI & Data Science student focused on analytics, BI, and machine learning."
+      content="Aditi Shastri is an aspiring Data Analyst and final-year AI and Data Science student exploring analytics, machine learning, and GIS."
     />
-    <title>Aditi Shastri | AI & Data Science Portfolio</title>
+    <meta name="theme-color" content="#f5f7fb" />
+    <title>Aditi Shastri | Aspiring Data Analyst</title>
+    <link rel="icon" href="favicon.svg" type="image/svg+xml" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap"
       rel="stylesheet"
     />
     <link rel="stylesheet" href="styles.css" />
   </head>
   <body>
+    <a class="skip-link" href="#home">Skip to content</a>
     <div class="site-shell">
       <header class="topbar">
-        <a href="#home" class="brand">Aditi Shastri</a>
+        <a class="brand" href="#home" aria-label="Aditi Shastri, home">
+          <span class="brand-mark" aria-hidden="true">A</span>
+          <span>Aditi Shastri</span>
+        </a>
         <nav class="nav-links" aria-label="Primary">
+          <a href="#home">Home</a>
           <a href="#about">About</a>
+          <a href="#skills">Skills</a>
           <a href="#projects">Projects</a>
           <a href="#experience">Experience</a>
-          <a href="#certification">Certifications</a>
+          <a href="#education">Education</a>
+          <a href="#certifications">Certifications</a>
+          <a href="#achievements">Achievements</a>
           <a href="#contact">Contact</a>
         </nav>
       </header>
 
-      <main id="home">
-        <section class="hero">
-          <p class="eyebrow">Final-Year B.Tech • AI & Data Science</p>
-          <h1>Aditi Shastri</h1>
-          <p class="hero-copy">
-            Final-year B.Tech student specializing in Artificial Intelligence and Data Science with hands-on experience in Python, SQL,
-data preprocessing, and visualization. Skilled in analyzing datasets, developing interactive Power BI dashboards, and
-generating meaningful insights using Pandas, NumPy, and Excel. Strong analytical and problem-solving abilities with an
-interest in applying data-driven approaches to business challenges. Seeking an entry-level Data Analyst opportunity.
-          </p>
-          <div class="hero-actions">
-            <a class="button primary" href="#projects">View Projects</a>
-            <a class="button secondary" href="#contact">Let’s Connect</a>
+      <main>
+        <section id="home" class="hero" aria-labelledby="hero-title">
+          <div class="hero-copy" data-reveal>
+            <p class="eyebrow"><span class="status-dot"></span> Aspiring Data Analyst <span class="eyebrow-divider">|</span> Data Science & AI</p>
+            <h1 id="hero-title">Aditi <span>Shastri</span></h1>
+            <p class="hero-intro">
+              I work with Python, SQL and Power BI to explore datasets, understand patterns and develop data-driven solutions. With an academic background in AI and Data Science, I enjoy combining analytical thinking with practical problem-solving.
+            </p>
+            <div class="skill-chips" aria-label="Key technologies">
+              <span>Python</span>
+              <span>SQL</span>
+              <span>Power BI</span>
+              <span>Data Visualization</span>
+              <span>Machine Learning</span>
+            </div>
+            <div class="hero-actions">
+              <a class="button primary" href="#projects">View My Projects <span aria-hidden="true">↗</span></a>
+              <a class="button secondary" href="https://drive.google.com/file/d/1HRPTro91I3KzPRRZ0TeviBBkd1FYHxJ2/view?usp=sharing" target="_blank" rel="noreferrer">Download Resume</a>
+              <a class="button text-button" href="#contact">Contact Me</a>
+            </div>
+            <div class="hero-socials">
+              <a href="https://github.com/AditiShastri13" target="_blank" rel="noreferrer">GitHub <span aria-hidden="true">↗</span></a>
+              <a href="https://www.linkedin.com/in/aditi-shastri-4b5349292" target="_blank" rel="noreferrer">LinkedIn <span aria-hidden="true">↗</span></a>
+            </div>
           </div>
-          <div class="hero-tags">
-            <span>SQL</span>
-            <span>Power BI</span>
-            <span>Python</span>
-            <span>Machine Learning</span>
-            <span>Data Visualization </span>
-            <span>Excel</span> 
-            <span>Data Analysis</span>
-            <span>Business Intelligence</span>
-            <span>Data Science </span>
+          <aside class="hero-aside" data-reveal aria-label="Areas of interest">
+            <p class="eyebrow">Areas of interest</p>
+            <p class="interest-line">Data <span>Analytics</span></p>
+            <p class="interest-line">Data <span>Science</span></p>
+            <p class="interest-line">Business <span>Analytics</span></p>
+            <div class="availability">
+              <span class="availability-mark" aria-hidden="true"></span>
+              <p>Interested in six-month internships and entry-level opportunities.</p>
+            </div>
+          </aside>
+        </section>
+
+        <section id="about" class="section about-section" aria-labelledby="about-title">
+          <div class="section-heading" data-reveal>
+            <p class="eyebrow">01 / About me</p>
+            <h2 id="about-title">Analytical thinking, grounded in practical work.</h2>
+          </div>
+          <div class="about-layout">
+            <div class="about-copy" data-reveal>
+              <p>I am a final-year B.Tech student specializing in Artificial Intelligence and Data Science at K. K. Wagh Institute of Engineering Education and Research, Nashik.</p>
+              <p>My interests lie in Data Analytics, Data Science and Business Analytics, particularly in exploring datasets, identifying meaningful patterns, creating visualizations and understanding how data can support better decisions.</p>
+              <p>Through academic and personal projects, I have worked with Python, SQL, Power BI and machine learning concepts. My work includes an e-commerce Marketplace Performance Analysis project and UrbanEye, a GIS-integrated encroachment detection system developed using satellite imagery and deep learning.</p>
+              <p>I enjoy learning through practical implementation, investigating problems and collaborating with others to develop solutions. I am looking to build my career in Data Analytics through opportunities where I can apply my technical foundation and continue developing my analytical skills.</p>
+            </div>
+            <aside class="profile-facts" data-reveal aria-label="Profile details">
+              <div class="fact-row">
+                <span>Degree</span>
+                <strong>B.Tech, Artificial Intelligence & Data Science</strong>
+              </div>
+              <div class="fact-row">
+                <span>College</span>
+                <strong>K. K. Wagh Institute of Engineering Education and Research, Nashik</strong>
+              </div>
+              <div class="fact-row">
+                <span>Graduation</span>
+                <strong>2027</strong>
+              </div>
+              <div class="fact-row">
+                <span>CGPA</span>
+                <strong>8.13</strong>
+              </div>
+              <div class="fact-row">
+                <span>Interests</span>
+                <strong>Data Analytics · Data Science · Business Analytics</strong>
+              </div>
+            </aside>
           </div>
         </section>
 
-        <section id="about" class="section">
-          <div class="section-heading">
-            <p class="eyebrow">About</p>
-            <h2>Analytical rigor with practical problem-solving.</h2>
+        <section id="skills" class="section skills-section" aria-labelledby="skills-title">
+          <div class="section-heading" data-reveal>
+            <p class="eyebrow">02 / Technical skills</p>
+            <h2 id="skills-title">Tools and concepts I’m building with.</h2>
+            <p class="section-lede">A practical foundation across data analysis, visualization, databases and AI.</p>
           </div>
-          <div class="about-grid">
-            <div class="about-card">
-              <h3>Education</h3>
-              <p>
-                K.K Wagh Institute Of Engineering Education and Research
-              </p>
-              <p>B.Tech in Artificial Intelligence & Data Science · Final Year</p>
-            </div>
-            <div class="about-card">
-              <h3>Core Skills</h3>
-              <ul>
-                <li>SQL • DBMS • MongoDB • Excel</li>
-                <li>Power BI • Pandas • NumPy • Data Visualization</li>
-                <li>Python • Machine Learning • Git • GitHub</li>
-              </ul>
-            </div>
+          <div class="skills-grid">
+            <article class="skill-group" data-reveal>
+              <span class="skill-index">01</span>
+              <h3>Programming languages</h3>
+              <div class="skill-tags"><span>Python</span><span>SQL</span></div>
+            </article>
+            <article class="skill-group" data-reveal>
+              <span class="skill-index">02</span>
+              <h3>Data analytics</h3>
+              <div class="skill-tags"><span>Pandas</span><span>NumPy</span><span>Data Cleaning</span><span>Exploratory Data Analysis</span><span>Microsoft Excel · Foundational</span></div>
+            </article>
+            <article class="skill-group" data-reveal>
+              <span class="skill-index">03</span>
+              <h3>Data visualization</h3>
+              <div class="skill-tags"><span>Power BI</span><span>DAX</span><span>Matplotlib</span><span>Seaborn</span></div>
+            </article>
+            <article class="skill-group" data-reveal>
+              <span class="skill-index">04</span>
+              <h3>Machine learning & AI</h3>
+              <div class="skill-tags"><span>Machine Learning Fundamentals</span><span>Predictive Modelling</span><span>PyTorch</span><span>Image Segmentation</span></div>
+            </article>
+            <article class="skill-group" data-reveal>
+              <span class="skill-index">05</span>
+              <h3>Databases</h3>
+              <div class="skill-tags"><span>MySQL</span><span>MongoDB</span></div>
+            </article>
+            <article class="skill-group" data-reveal>
+              <span class="skill-index">06</span>
+              <h3>Tools & technologies</h3>
+              <div class="skill-tags"><span>MySQL Workbench</span><span>Jupyter Notebook</span><span>Google Colab</span><span>QGIS</span><span>VS Code</span><span>Git</span><span>GitHub</span></div>
+            </article>
           </div>
         </section>
 
-        <section id="projects" class="section">
-          <div class="section-heading">
-            <p class="eyebrow">Selected Projects</p>
-            <h2>Practical work across analytics, SQL, and machine learning.</h2>
+        <section id="projects" class="section projects-section" aria-labelledby="projects-title">
+          <div class="section-heading" data-reveal>
+            <p class="eyebrow">03 / Selected projects</p>
+            <h2 id="projects-title">Project work, from data preparation to useful insight.</h2>
+            <p class="section-lede">Featured case studies first, followed by smaller academic and personal projects.</p>
           </div>
-          <div class="card-grid">
-            <article class="project-card">
-              <p class="meta">01 / ANALYTICS</p>
-              <h3>Marketplace Performance Analysis</h3>
-              <p>An exploratory data analysis project evaluating e-commerce marketplace performance through revenue trends, seller performance, geographic sales distribution, product insights, and order cancellations.</p>
-              <p>Dataset: Brazilian E-Commerce (Olist)</p>
-              <span>Python • Pandas • NumPy • Matplotlib • Seaborn</span>
-            </article>
-            <article class="project-card">
-              <p class="meta">02 / WEB</p>
-              <h3>Personal Portfolio Website</h3>
-              <p>A responsive portfolio website built with HTML, CSS, and JavaScript and deployed on GitHub Pages.</p>
-              <span>HTML • CSS • JavaScript • GitHub Pages</span>
-            </article>
-            <article class="project-card">
-              <p class="meta">03 / ML</p>
-              <h3>GenoScope</h3>
-              <p>A machine-learning exploration for interpreting genomic patterns and presenting model insights clearly.</p>
-              <span>Python • Pandas • Scikit-learn</span>
-            </article>
-            <article class="project-card">
-              <p class="meta">04 / SQL</p>
-              <h3>SQL Recipe Database</h3>
-              <p>A relational database project built around clean schemas, useful queries, and accessible recipe discovery.</p>
-              <span>SQL • MySQL • Database Design</span>
-            </article>
-            <article class="project-card">
-              <p class="meta">05 / ANALYTICS</p>
+
+          <article class="case-study urbaneye" data-reveal>
+            <div class="case-heading">
+              <div>
+                <p class="project-category">Final-year project <span>·</span> AI, Deep Learning & GIS</p>
+                <h3>UrbanEye <span>— Automated Encroachment Detection System</span></h3>
+                <p class="case-summary">An AI- and GIS-integrated system designed to identify potential land-use changes and possible encroachments in urban areas using multi-temporal satellite imagery and cadastral information. The project focuses on Nashik City, including areas along the Godavari River.</p>
+              </div>
+              <span class="project-number" aria-hidden="true">01</span>
+            </div>
+
+            <div>
+              <h4>My contribution</h4>
+              <p class="case-summary">As the Data Acquisition & Preprocessing Lead, I was responsible for acquiring and preparing the geographic data for the UrbanEye system.</p>
+                <ul>
+                  <li>Acquired cadastral and parcel boundary information through BhuNaksha and satellite imagery through Bhoonidhi.</li>
+                  <li>Georeferenced and aligned geographic datasets in QGIS; extracted and overlaid parcel boundaries.</li>
+                  <li>Performed raster and vector preprocessing, image normalization, clipping and masking.</li>
+                  <li>Prepared geographic data in GeoJSON and Shapefile formats for deep-learning dataset preparation.</li>
+                </ul>
+            </div>
+
+
+            <div class="case-footer">
+              <div class="tech-list" aria-label="Technologies used">
+                <span>Python</span><span>PyTorch</span><span>QGIS</span><span>Rasterio</span><span>NumPy</span><span>GDAL</span><span>Geospatial processing</span>
+              </div>
+            </div>
+
+          </article>
+
+          <article class="case-study marketplace" data-reveal>
+            <div class="case-heading">
+              <div>
+                <p class="project-category">Data analytics <span>·</span> E-commerce</p>
+                <h3>Marketplace Performance Analysis</h3>
+                <p class="case-summary">An end-to-end analysis of Brazilian e-commerce marketplace data using the Olist dataset to understand marketplace performance and identify business trends.</p>
+              </div>
+              <span class="project-number" aria-hidden="true">02</span>
+            </div>
+            <div class="case-columns">
+              <section class="case-block">
+                <h4>Business questions</h4>
+                <p>How do revenue and seller performance vary? Which product categories and regions contribute to sales? What patterns appear in cancellations and delivery performance?</p>
+                <h4 class="subheading">Analysis workflow</h4>
+                <ul>
+                  <li>Imported and organized multiple Olist datasets in MySQL; explored the data using SQL.</li>
+                  <li>Cleaned data and performed exploratory analysis with Python and Pandas.</li>
+                  <li>Investigated revenue, sellers, product categories, geography, cancellations and delivery performance.</li>
+                  <li>Created visualizations with Matplotlib and Seaborn and an interactive Power BI dashboard with KPIs, monthly revenue, geography and filters.</li>
+                </ul>
+              </section>
+              <section class="case-block">
+                <h4>Outcome</h4>
+                <p>Created an analytical workflow combining SQL, Python and Power BI to explore e-commerce performance and present findings through an interactive dashboard.</p>
+                <p>The Power BI sales dashboard is presented here as part of this marketplace project; no separate project repository or demo was available to verify it as distinct work.</p>
+                <div class="tech-list"><span>MySQL</span><span>Python</span><span>Pandas</span><span>NumPy</span><span>Matplotlib</span><span>Seaborn</span><span>Power BI</span><span>DAX</span></div>
+              </section>
+            </div>
+          </article>
+
+          <div class="project-grid compact-projects">
+            <article class="small-project" data-reveal>
+              <p class="project-category">Exploratory data analysis</p>
               <h3>Titanic Data Analysis</h3>
-              <p>An exploratory analysis uncovering survival patterns through cleaning, segmentation, and visual storytelling.</p>
-              <span>Python • Pandas • NumPy • Matplotlib</span>
+              <p>Investigated passenger survival patterns, cleaned and processed the data with Python and Pandas, explored relationships between passenger attributes and survival, and visualized findings.</p>
+              <div class="tech-list"><span>Python</span><span>Pandas</span><span>NumPy</span><span>Matplotlib</span></div>
             </article>
-            <article class="project-card">
-              <p class="meta">06 / CLASSIFICATION</p>
+            <article class="small-project" data-reveal>
+              <p class="project-category">Database design</p>
+              <h3>SQL Recipe Database</h3>
+              <p>A relational database project built around clean schemas, useful queries and accessible recipe discovery.</p>
+              <div class="tech-list"><span>SQL</span><span>MySQL</span><span>Database Design</span></div>
+            </article>
+            <article class="small-project" data-reveal>
+              <p class="project-category">Web development</p>
+              <h3>Personal Portfolio Website</h3>
+              <p>A responsive portfolio website built with HTML, CSS and JavaScript and deployed on GitHub Pages.</p>
+              <div class="tech-list"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>GitHub Pages</span></div>
+              <a class="inline-link" href="https://aditishastri13.github.io/Portfolio/" target="_blank" rel="noreferrer">Open portfolio <span aria-hidden="true">↗</span></a>
+            </article>
+            <article class="small-project" data-reveal>
+              <p class="project-category">Classification</p>
               <h3>Iris Classification</h3>
               <p>A supervised learning project comparing classifiers and communicating outcomes with simple, interpretable metrics.</p>
-              <span>Python • Machine Learning • Classification</span>
-            </article>
-            <article class="project-card">
-              <p class="meta">07 / BI</p>
-              <h3>Power BI Sales Dashboard</h3>
-              <p>An interactive dashboard designed to track sales performance, spot trends, and support faster commercial decisions.</p>
-              <span>Power BI • Excel • DAX • Data Modeling</span>
+              <div class="tech-list"><span>Python</span><span>Machine Learning</span><span>Classification</span></div>
             </article>
           </div>
         </section>
 
-        <section id="experience" class="section">
-          <div class="section-heading">
-            <p class="eyebrow">Experience</p>
-            <h2>Hands-on experience through internships and industry exposure.</h2>
+        <section id="experience" class="section experience-section" aria-labelledby="experience-title">
+          <div class="section-heading" data-reveal>
+            <p class="eyebrow">04 / Experience</p>
+            <h2 id="experience-title">Learning through internships and practical work.</h2>
           </div>
-          <div class="timeline">
-            <article class="timeline-item">
-              <div class="timeline-date">Oct 2024 – Nov 2024</div>
-              <div>
-                <h3>Data Science Intern • CodSoft</h3>
-                <p>Built machine-learning models using Python, with data preprocessing and exploratory analysis to make results more reliable and interpretable.</p>
-                <span>Python • Pandas • NumPy • Machine Learning • Data Analysis</span>
+          <div class="experience-list">
+            <article class="experience-item" data-reveal>
+              <div class="experience-date"><span>Oct 2024 — Nov 2024</span><span>Remote</span></div>
+              <div class="experience-body">
+                <p class="project-category">Internship <span>·</span> Data Science</p>
+                <h3>Data Science Intern <span>— CodSoft</span></h3>
+                <ul>
+                  <li>Performed data preprocessing and exploratory data analysis using Python.</li>
+                  <li>Analyzed datasets to identify patterns and meaningful insights.</li>
+                  <li>Worked on machine-learning-based predictive modelling tasks and used Python libraries to support analysis and model development.</li>
+                </ul>
+                <div class="tech-list"><span>Python</span><span>Pandas</span><span>NumPy</span><span>Data Analysis</span><span>Machine Learning</span></div>
               </div>
             </article>
-            <article class="timeline-item">
-              <div class="timeline-date">Sept 2025 – Nov 2025</div>
-              <div>
-                <h3>Content Writing Intern • Ayunext Solutions</h3>
-                <p>Created SEO-friendly technical content, performed keyword research, and refined content for stronger clarity, discoverability, and reader value.</p>
-                <span>SEO • Research • Technical Writing • Communication</span>
+            <article class="experience-item" data-reveal>
+              <div class="experience-date"><span>Sept 2025 — Nov 2025</span><span>Nashik</span></div>
+              <div class="experience-body">
+                <p class="project-category">Internship <span>·</span> Content</p>
+                <h3>Content Writing Intern <span>— Ayunext Solutions</span></h3>
+                <ul>
+                  <li>Created blogs, articles, case studies and professional LinkedIn content.</li>
+                  <li>Researched industry trends and developed content ideas.</li>
+                  <li>Simplified technical and financial concepts into reader-friendly content and supported SEO-focused initiatives.</li>
+                </ul>
+                <div class="tech-list"><span>Research</span><span>Technical Writing</span><span>SEO</span><span>Content Development</span><span>Communication</span></div>
               </div>
             </article>
           </div>
         </section>
 
-        <section id="certification" class="section">
-          <div class="section-heading">
-            <p class="eyebrow">Certifications</p>
-            <h2>Credentials that strengthen analytics, programming, and business thinking.</h2>
+        <section id="education" class="section education-section" aria-labelledby="education-title">
+          <div class="section-heading" data-reveal>
+            <p class="eyebrow">05 / Education</p>
+            <h2 id="education-title">Academic foundation.</h2>
           </div>
-          <div class="card-grid">
-            <article class="cert-card">
-              <h3>SQL (Basics)</h3>
-              <p>HackerRank | 30 November 2026</p>
-              <p>Credential ID: A82C303C4C52</p>
-              <p>Category: Technical Certification</p>
+          <div class="education-grid">
+            <article class="education-card featured-education" data-reveal>
+              <p class="project-category">2023 — 2027 <span>·</span> Nashik</p>
+              <h3>B.Tech <span>— Artificial Intelligence and Data Science</span></h3>
+              <p>K. K. Wagh Institute of Engineering Education and Research, Nashik</p>
+              <p class="education-score">CGPA <strong>8.13</strong></p>
             </article>
-            <article class="cert-card">
-              <h3>Data Analytics Job Simulation</h3>
-              <p>Deloitte | Forage · April 2026</p>
-              <p>Completed a virtual job simulation focused on business problems using data analytics, visualization, and dashboard design.</p>
+            <article class="education-card" data-reveal>
+              <p class="project-category">Higher Secondary Certificate</p>
+              <h3>HSC</h3>
+              <p>Smt. Sandraben Shroff Gnyan Dham School, Vapi</p>
+              <p>Score <strong>77.6%</strong></p>
             </article>
-            <article class="cert-card">
-              <h3>Excel Essential</h3>
-              <p>MKCL Ltd. · October 2024</p>
-              <p>Gained a strong foundation in Microsoft Excel, formulas, data organization, and spreadsheet management.</p>
-            </article>
-            <article class="cert-card">
-              <h3>Multi-Platform Digital Marketing</h3>
-              <p>MKCL Ltd. · October 2024</p>
-              <p>Learned digital marketing fundamentals including branding, content strategy, and online marketing techniques.</p>
-            </article>
-            <article class="cert-card">
-              <h3>Universal Human Values Workshop</h3>
-              <p>AICTE · January 2025</p>
-              <p>Completed a six-day workshop focused on ethics, teamwork, leadership, communication, and professional values.</p>
+            <article class="education-card" data-reveal>
+              <p class="project-category">Secondary School Certificate</p>
+              <h3>SSC</h3>
+              <p>Smt. Sandraben Shroff Gnyan Dham School, Vapi </p>
+              <p>Score <strong>80.2%</strong></p>
             </article>
           </div>
         </section>
 
-        <section id="contact" class="section contact-section">
-          <p class="eyebrow">Contact</p>
-          <h2>Ready to bring analytical thinking to your team.</h2>
-          <p>
-            For campus placements and entry-level opportunities, I am excited to contribute across analytics, business problem-solving, and engineering.
-          </p>
-          <div class="hero-actions">
-            <a class="button primary" href="https://drive.google.com/file/d/1HRPTro91I3KzPRRZ0TeviBBkd1FYHxJ2/view?usp=sharing">Download Resume</a>
-            <a class="button secondary" href="mailto:aditishastri2005@gmail.com">Email Me</a>
+        <section id="certifications" class="section certifications-section" aria-labelledby="certifications-title">
+          <div class="section-heading" data-reveal>
+            <p class="eyebrow">06 / Certifications</p>
+            <h2 id="certifications-title">Learning, recognized.</h2>
+            <p class="section-lede">Certificate scans and verification links were not present in the project files.</p>
           </div>
-          <div class="contact-links">
-            <a class="button secondary" href="https://www.linkedin.com/in/aditi-shastri-4b5349292" target="_blank" rel="noreferrer">LinkedIn</a>
-            <a class="button secondary" href="https://github.com/AditiShastri13" target="_blank" rel="noreferrer">GitHub</a>
+          <div class="certification-group">
+            <h3>Technical & professional</h3>
+            <div class="cert-grid">
+              <article class="cert-card" data-reveal>
+                <p class="cert-type">Technical</p>
+                <h4>SQL (Basic)</h4>
+                <p>HackerRank <span>·</span> November 2026</p>
+                <p class="credential-id">Credential ID: A82C303C4C52</p>
+              </article>
+              <article class="cert-card" data-reveal>
+                <p class="cert-type">Job simulation</p>
+                <h4>Data Analytics Job Simulation</h4>
+                <p>Deloitte / Forage <span>·</span> April 2026</p>
+                <p>Completed a virtual job simulation focused on business problems using data analytics, visualization and dashboard design.</p>
+              </article>
+              <article class="cert-card" data-reveal>
+                <p class="cert-type">Internship</p>
+                <h4>Data Science Virtual Internship</h4>
+                <p>CodSoft <span>·</span> 2024</p>
+              </article>
+              <article class="cert-card" data-reveal>
+                <p class="cert-type">Technical</p>
+                <h4>Excel Essentials</h4>
+                <p>MKCL Ltd. <span>·</span> October 2024</p>
+                <p>Foundation in Microsoft Excel, formulas, data organization and spreadsheet management.</p>
+              </article>
+            </div>
+          </div>
+          <div class="certification-group additional-learning">
+            <h3>Additional learning</h3>
+            <div class="cert-grid">
+              <article class="cert-card" data-reveal>
+                <h4>Multi-Platform Digital Marketing</h4>
+                <p>MKCL Ltd. <span>·</span> October 2024</p>
+              </article>
+              <article class="cert-card" data-reveal>
+                <h4>Universal Human Values Workshop</h4>
+                <p>AICTE <span>·</span> January 2025</p>
+                <p>Six-day workshop focused on ethics, teamwork, leadership, communication and professional values.</p>
+              </article>
+            </div>
+          </div>
+          <div class="credential-placeholder" role="note">
+            <strong>Certificate images and verification links</strong>
+            <span>Not present in the project files. Add verified materials under <code>assets/certificates/</code> before linking them here.</span>
+          </div>
+        </section>
+
+        <section id="achievements" class="section achievements-section" aria-labelledby="achievements-title">
+          <div class="section-heading" data-reveal>
+            <p class="eyebrow">07 / Achievements</p>
+            <h2 id="achievements-title">A team achievement worth celebrating.</h2>
+          </div>
+          <article class="achievement-card" data-reveal>
+            <div class="achievement-label">First Prize <span>·</span> Department Project Colloquium 2026</div>
+            <h3>UrbanEye — Automated Encroachment Detection System</h3>
+            <p class="achievement-institution">K. K. Wagh Institute of Engineering Education and Research</p>
+            <p>Recognized for the team's project implementation, research contribution and presentation of an AI- and GIS-integrated approach to urban encroachment monitoring.</p>
+            <p class="achievement-note">Award certificate image not found. If available, add it as <code>assets/certificates/urbaneye-colloquium-2026.jpg</code>.</p>
+          </article>
+        </section>
+
+        <section id="contact" class="section contact-section" aria-labelledby="contact-title">
+          <div class="contact-copy" data-reveal>
+            <p class="eyebrow">08 / Contact</p>
+            <h2 id="contact-title">Open to meaningful opportunities.</h2>
+            <p>I'm interested in opportunities where I can apply my skills in Data Analytics, Data Science and AI, learn through practical projects and contribute to meaningful work.</p>
+            <p class="availability-copy">Available for six-month internships and entry-level opportunities in Data Analytics and related fields.</p>
+          </div>
+          <div class="contact-card" data-reveal>
+            <p class="contact-label">Get in touch</p>
+            <a class="contact-email" href="mailto:aditishastri2005@gmail.com">aditishastri2005@gmail.com</a>
+            <p class="location">Nashik, Maharashtra, India</p>
+            <div class="contact-buttons">
+              <a class="button primary" href="mailto:aditishastri2005@gmail.com">Email Me</a>
+              <a class="button secondary" href="https://drive.google.com/file/d/18E56quS38F_bkuppWhhHnRjJ_c1DYuMf/view?usp=sharing" target="_blank" rel="noreferrer">Download Resume</a>
+            </div>
+            <div class="contact-links">
+              <a href="https://www.linkedin.com/in/aditi-shastri-4b5349292" target="_blank" rel="noreferrer">LinkedIn <span aria-hidden="true">↗</span></a>
+              <a href="https://github.com/AditiShastri13" target="_blank" rel="noreferrer">GitHub <span aria-hidden="true">↗</span></a>
+              <a href="https://aditishastri13.github.io/Portfolio/" target="_blank" rel="noreferrer">Portfolio <span aria-hidden="true">↗</span></a>
+            </div>
           </div>
         </section>
       </main>
 
-      <footer>
+      <footer class="site-footer">
+        <a class="footer-brand" href="#home">Aditi Shastri<span>.</span></a>
         <p>© <span id="year"></span> Aditi Shastri. All rights reserved.</p>
+        <a class="back-to-top" href="#home">Back to top ↑</a>
       </footer>
     </div>
 
