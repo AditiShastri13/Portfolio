@@ -1,45 +1,21 @@
-# Aditi Shastri Portfolio
+# Aditi Shastri | Personal Portfolio
 
-A responsive personal portfolio built with HTML, CSS, and vanilla JavaScript.
+Welcome to my personal portfolio repository! This website showcases my educational background, technical skills, projects, internship experiences, certifications and achievements in the field of Artificial Intelligence and Data Science.
 
-## Local preview
+🌐 **Live Portfolio:** [Visit My Portfolio](https://aditishastri13.github.io/Portfolio/)
 
-From the project directory, run:
+## 👩‍💻 About Me
 
-```powershell
-python -m http.server 8000
-```
+I am Aditi Shastri, an Artificial Intelligence and Data Science undergraduate with an interest in Data Analytics.
 
-Then open `http://localhost:8000`.
+I enjoy exploring data, identifying meaningful patterns and developing practical technology solutions to solve real-world problems.
 
-## Project assets to add
+I am continuously learning and improving my technical skills while exploring opportunities to apply my knowledge in real-world projects.
 
-The project currently contains no screenshots, certificate scans, award images, or local resume PDF. The site uses clearly labelled placeholders for the project visuals rather than fabricated screenshots.
+## 🛠️ Technologies Used
 
-Add verified project images under `assets/projects/` using these suggested names:
+The portfolio is developed using:
 
-- `urbaneye-satellite-source.jpg`
-- `urbaneye-qgis-overlay.png`
-- `urbaneye-change-output.png`
-- `urbaneye-workflow.png`
-- `marketplace-dashboard.png`
-- `marketplace-eda.png`
-
-Add certificate or award images under `assets/certificates/` when available. Only add public, verified repository, demo, and certificate URLs to the relevant cards.
-
-The current portfolio already contained a Google Drive resume link, which is retained in the hero and contact section. Confirm that the link points to your current resume and is accessible. No resume PDF was found in the repository. To use a local PDF instead, add the latest file as `assets/resume/Aditi-Shastri-Resume.pdf`, then replace both existing Google Drive links in `index.html` with that local path.
-
-## GitHub Pages deployment
-
-1. Push `index.html`, `styles.css`, `script.js`, and `favicon.svg` to the repository's deployment branch.
-2. In repository **Settings → Pages**, choose **Deploy from a branch**.
-3. Select the deployment branch and the `/ (root)` folder, then save.
-4. Wait for the Pages deployment to finish.
-
-The published site is [aditishastri13.github.io/Portfolio](https://aditishastri13.github.io/Portfolio/).
-
-## Content verification notes
-
-- The Power BI sales dashboard is described within the Marketplace case study because the supplied information describes an interactive dashboard as part of that analysis; separate project status was not verifiable.
-- GenoScope is not listed because a working implementation or demo was not available to verify.
-- Project repository and live demo links, certificate verification links, and certificate/award images were not present in the project files.
+- **HTML5** – Website structure
+- **CSS3**
+- **JavaScript**
